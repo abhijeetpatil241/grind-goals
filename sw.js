@@ -1,4 +1,4 @@
-const CACHE = 'grind-v1';
+const CACHE = 'grind-v2';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 const INDEX = new URL('index.html', self.registration.scope).href;

@@ -186,7 +186,7 @@ function viewToday() {
         <h3>How this works</h3>
         <ol>
           <li>Pick 4 or 5 goals you'd be proud to finish by ${esc(fmtShort(addDays(addMonths(t, 6), -1)))}.</li>
-          <li>Give each one small task you'll do every day.</li>
+          <li>Give each one a small task you'll do every day.</li>
           <li>Set what should be true at the end of each month.</li>
           <li>Open this once a day and tick. Log extra when you do more.</li>
         </ol>
